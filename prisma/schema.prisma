@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model BambooRecord {
+  id                  Int           @id @default(autoincrement())
+  codigoFicha         String        @unique
+  fechaRegistro       DateTime      @default(now())
+  nombreParticipante  String
+  organizacion        String
+  numeroCedula        String
+  telefonoCelular     String
+  areaProtegida       String
+  abraeOInstitucion   String
+  estado              String
+  municipio           String
+  parroquia           String
+  localidad           String
+  sector              String
+  cuerpoAgua          String
+  distanciaAgua       Float
+  nombreComunBambu    String
+  diametroMenor       Float
+  diametroMayor       Float
+  ubicacionMaps       String
+  estaturaPersonaEscala String?
+  fotos               BambooPhoto[]
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+
+  @@index([estado, municipio, parroquia])
+  @@index([createdAt])
+}
+
+model BambooPhoto {
+  id             Int          @id @default(autoincrement())
+  bambooRecordId Int
+  slotIndex      Int
+  codigoFoto     String
+  etiqueta       String?
+  url            String
+  createdAt      DateTime     @default(now())
+  bambooRecord   BambooRecord @relation(fields: [bambooRecordId], references: [id], onDelete: Cascade)
+
+  @@unique([bambooRecordId, slotIndex])
+}
+
+model SystemSetting {
+  key                 String   @id
+  registrationEnabled Boolean  @default(true)
+  closedMessage       String   @default("El registro de fichas de bambú está temporalmente cerrado por el administrador.")
+  updatedAt           DateTime @updatedAt
+}
