@@ -27,15 +27,15 @@ export default function BambooHeroBanner({
       {/* Imagen de fondo estable */}
       <Image
         src="/images/bamboo-hero-banner.jpg"
-        alt="Tallos de bambú en Venezuela"
+        alt="Bosque de bambú en Venezuela"
         fill
         priority
-        className="object-cover object-right opacity-85"
+        className="object-cover object-center"
       />
 
-      {/* Capas de sombreado verde oliva oscuro fieles a la imagen de referencia */}
-      <div className="absolute inset-0 bg-[#1e2a20]/55" />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#233025]/92 via-[#283629]/75 to-[#1c261d]/45" />
+      {/* Degradado lateral equilibrado para resaltar el bosque y mantener lectura nítida */}
+      <div className="absolute inset-0 bg-[#152218]/35" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#132216]/90 via-[#1b2e1f]/65 to-transparent" />
 
       {/* Contenido principal */}
       <div className="relative z-10 mx-auto max-w-6xl px-6 py-12 sm:px-10 sm:py-16 lg:py-20">
@@ -48,8 +48,8 @@ export default function BambooHeroBanner({
         </a>
 
         <div className="mt-4">
-          <span className="inline-block rounded-full bg-[#3f8c46]/85 px-3 py-0.5 text-[11px] font-semibold text-white shadow-sm">
-            Mixto
+          <span className="inline-block rounded-full bg-[#3f8c46]/90 px-3 py-0.5 text-[11px] font-semibold text-white shadow-sm">
+            Virtual
           </span>
         </div>
 
@@ -67,7 +67,7 @@ export default function BambooHeroBanner({
         <div className="mt-7 flex flex-wrap items-center gap-2.5 sm:gap-3">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/15 px-3.5 py-1.5 text-xs font-medium text-white/95 backdrop-blur-md">
             <GraduationCap className="h-3.5 w-3.5 shrink-0 text-white/85" />
-            <span>Mixto</span>
+            <span>Virtual</span>
           </span>
 
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/15 px-3.5 py-1.5 text-xs font-medium text-white/95 backdrop-blur-md">
