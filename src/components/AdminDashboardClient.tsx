@@ -274,7 +274,7 @@ export default function AdminDashboardClient({
 
   return (
     <div className="flex min-h-screen flex-col bg-[#f5f8f5]">
-      <Navbar showRegisterButton={false} />
+      <Navbar />
 
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">

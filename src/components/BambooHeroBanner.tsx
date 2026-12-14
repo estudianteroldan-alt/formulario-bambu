@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import {
-  ArrowLeft,
   Clock,
   GraduationCap,
   Lock,
@@ -39,15 +38,7 @@ export default function BambooHeroBanner({
 
       {/* Contenido principal */}
       <div className="relative z-10 mx-auto max-w-6xl px-6 py-12 sm:px-10 sm:py-16 lg:py-20">
-        <a
-          href="#como-registrar"
-          className="inline-flex items-center gap-1.5 text-xs font-medium text-white/75 transition hover:text-white"
-        >
-          <ArrowLeft className="h-3.5 w-3.5" />
-          <span>Volver a Formación</span>
-        </a>
-
-        <div className="mt-4">
+        <div>
           <span className="inline-block rounded-full bg-[#3f8c46]/90 px-3 py-0.5 text-[11px] font-semibold text-white shadow-sm">
             Virtual
           </span>
@@ -58,9 +49,9 @@ export default function BambooHeroBanner({
         </h1>
 
         <p className="mt-3.5 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-[15px]">
-          Curso teórico-práctico que capacita en identificación, manejo
-          sostenible y registro institucional del bambú, con jornada de práctica
-          de campo en ABRAE del territorio nacional.
+          2da Cohorte del curso teórico-práctico que capacita en identificación,
+          manejo sostenible y registro institucional del bambú, con jornada de
+          práctica de campo en ABRAE del territorio nacional.
         </p>
 
         {/* Píldoras informativas inferiores */}
@@ -73,8 +64,8 @@ export default function BambooHeroBanner({
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/15 px-3.5 py-1.5 text-xs font-medium text-white/95 backdrop-blur-md">
             <Clock className="h-3.5 w-3.5 shrink-0 text-white/85" />
             <span>
-              Teórico-práctico · Áreas Bajo Régimen de Administración Especial
-              (ABRAE)
+              2da Cohorte del curso teórico-práctico · Áreas Bajo Régimen de
+              Administración Especial (ABRAE)
             </span>
           </span>
 

@@ -50,10 +50,7 @@ export default function HomeClient() {
 
   return (
     <div className="flex min-h-screen flex-col bg-[#f5f8f5]">
-      <Navbar
-        onOpenRegister={handleOpenModal}
-        registrationEnabled={registrationEnabled}
-      />
+      <Navbar />
 
       {/* Banner principal estable (reemplaza el carrusel anterior) */}
       <BambooHeroBanner
