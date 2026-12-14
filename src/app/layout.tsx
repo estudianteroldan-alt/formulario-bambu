@@ -14,9 +14,34 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://formulario-bambu.vercel.app"),
   title: "Fundambiente | Registro Comunitario de Bambú en Venezuela",
   description:
     "Plataforma institucional de Fundambiente para la documentación y registro comunitario de especies de bambú en Venezuela.",
+  openGraph: {
+    type: "website",
+    locale: "es_VE",
+    url: "https://formulario-bambu.vercel.app",
+    siteName: "Fundambiente · Registro de Bambú",
+    title: "Fundambiente | Registro Comunitario de Bambú en Venezuela",
+    description:
+      "Plataforma institucional de Fundambiente para la documentación y registro comunitario de especies de bambú en Venezuela.",
+    images: [
+      {
+        url: "/images/og-bambu.png",
+        width: 512,
+        height: 512,
+        alt: "Fundambiente · Registro Comunitario de Bambú en Venezuela",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "Fundambiente | Registro Comunitario de Bambú en Venezuela",
+    description:
+      "Plataforma institucional de Fundambiente para la documentación y registro comunitario de especies de bambú en Venezuela.",
+    images: ["/images/og-bambu.png"],
+  },
 };
 
 export default function RootLayout({
