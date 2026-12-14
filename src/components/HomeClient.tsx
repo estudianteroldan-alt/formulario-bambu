@@ -12,7 +12,7 @@ import {
   PlusCircle,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
-import BambooCarousel from "@/components/BambooCarousel";
+import BambooHeroBanner from "@/components/BambooHeroBanner";
 import BambooFormModal from "@/components/BambooFormModal";
 
 export default function HomeClient() {
@@ -55,6 +55,12 @@ export default function HomeClient() {
         registrationEnabled={registrationEnabled}
       />
 
+      {/* Banner principal estable (reemplaza el carrusel anterior) */}
+      <BambooHeroBanner
+        onOpenRegister={handleOpenModal}
+        registrationEnabled={registrationEnabled}
+      />
+
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         {!registrationEnabled && (
           <div className="mb-6 flex items-start gap-3 rounded-2xl border border-amber-300 bg-amber-50 px-5 py-4 text-sm text-amber-950 shadow-sm">
@@ -89,14 +95,11 @@ export default function HomeClient() {
           </div>
         )}
 
-        {/* Carrusel principal de especies e información de bambú */}
-        <BambooCarousel
-          onOpenRegister={handleOpenModal}
-          registrationEnabled={registrationEnabled}
-        />
-
         {/* Sección informativa del proceso de registro comunitario */}
-        <section className="mt-10 rounded-3xl border border-emerald-950/10 bg-white p-6 shadow-sm sm:p-10">
+        <section
+          id="como-registrar"
+          className="mt-2 rounded-3xl border border-emerald-950/10 bg-white p-6 shadow-sm sm:p-10"
+        >
           <div className="flex flex-col justify-between gap-6 border-b border-slate-100 pb-6 md:flex-row md:items-center">
             <div className="max-w-2xl">
               <span className="text-xs font-bold tracking-wider text-[#6AB832] uppercase">
